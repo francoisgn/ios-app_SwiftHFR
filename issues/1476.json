@@ -1,0 +1,153 @@
+{
+ "item": {
+  "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1476",
+  "repository_url": "https://api.github.com/repos/ezzz/HFRnow",
+  "labels_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1476/labels{/name}",
+  "comments_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1476/comments",
+  "events_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1476/events",
+  "html_url": "https://github.com/ezzz/HFRnow/issues/1476",
+  "id": 6669042025,
+  "node_id": "I_kwDOCP8v9c8AAAABjYGBaQ",
+  "number": 1476,
+  "title": "[SwiftHFR] Grouped lists: 1 px unpainted seam between rows at fractional heights (visible with the group outline)",
+  "user": {
+   "login": "francoisgn",
+   "id": 32835330,
+   "node_id": "MDQ6VXNlcjMyODM1MzMw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/32835330?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/francoisgn",
+   "html_url": "https://github.com/francoisgn",
+   "followers_url": "https://api.github.com/users/francoisgn/followers",
+   "following_url": "https://api.github.com/users/francoisgn/following{/other_user}",
+   "gists_url": "https://api.github.com/users/francoisgn/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/francoisgn/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/francoisgn/subscriptions",
+   "organizations_url": "https://api.github.com/users/francoisgn/orgs",
+   "repos_url": "https://api.github.com/users/francoisgn/repos",
+   "events_url": "https://api.github.com/users/francoisgn/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/francoisgn/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "labels": [
+   {
+    "id": 12850926585,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmT-Q",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/type:%20bug",
+    "name": "type: bug",
+    "color": "d73a4a",
+    "default": false,
+    "description": "Something does not work as expected",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927523,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmXow",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/priority:%20low",
+    "name": "priority: low",
+    "color": "0e8a16",
+    "default": false,
+    "description": "When possible",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927722,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmYag",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/difficulty:%20medium",
+    "name": "difficulty: medium",
+    "color": "f9d0c4",
+    "default": false,
+    "description": "Needs design or careful porting (Opus)",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928373,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fma9Q",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/area:%20app",
+    "name": "area: app",
+    "color": "ededed",
+    "default": false,
+    "description": "iOS app / UI",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928810,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmcqg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/status:%20ready",
+    "name": "status: ready",
+    "color": "0e8a16",
+    "default": false,
+    "description": "Specified and ready to be picked",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 13011372178,
+    "node_id": "LA_kwDOCP8v9c8AAAADB4nIkg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/origin:%20swift-feedback",
+    "name": "origin: swift-feedback",
+    "color": "99dede",
+    "default": false,
+    "description": "Found by testing SwiftHFR: operator device tests, beta testers, Mac checks, Bybifok on SwiftHFR",
+    "archived_at": null,
+    "archived_by": null
+   }
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [],
+  "milestone": null,
+  "comments": 0,
+  "created_at": "2026-11-28T17:35:57Z",
+  "updated_at": "2026-11-28T17:35:57Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "COLLABORATOR",
+  "issue_field_values": [],
+  "type": null,
+  "status": {
+   "id": 2,
+   "name": "Backlog",
+   "category": "backlog"
+  },
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+   "total": 0,
+   "completed": 0,
+   "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+   "blocked_by": 0,
+   "total_blocked_by": 0,
+   "blocking": 0,
+   "total_blocking": 0
+  },
+  "body": "### Summary\nAs a user of a flat theme (Rétro 5250, OG clair) with the group outline on, I see a 1 px unpainted line across a grouped section where two rows meet at a fractional height, so the section's sides look cut. Found while fixing #1456 (PR #1462); it predates that PR: nothing, fill included, paints that pixel row.\n\n### What was measured\nReal `SettingsView` on the iPhone Duo simulator (iOS 27.2), 390x1900 pt window (1170x5700 px), boundary between « Taille du texte » and « Rotation d'écran ». Rows with no outline pixel in the side columns, y 2300 to 2650 px:\n\n| Render | Left outline (x = 48-50) | Right outline (x = 867-869) |\n|---|---|---|\n| Rétro dark, before a 0.5 pt overlap attempt (d46137a9) | y = 2469 | y = 2469 |\n| Rétro dark, with the overlap (a5ab07ce) | y = 2469 | y = 2469 |\n| OG clair light, before (d46137a9) | y = 2469 | y = 2469 |\n| OG clair light, with the overlap (a5ab07ce) | y = 2469 | y = 2469 |\n\nThe whole pixel row (outline columns and their neighbours) is the page background: no fill, no outline.\n\n### Likely cause (not verified)\nThe two rows' frames are fractional and each is pixel-snapped on its own, leaving one pixel row that neither covers. Each row's background (`listRowBackground`) is clipped to its cell, so a stroke that reaches past the row edge is clipped too: extending the side lines by 0.5 pt past the row edges (tried in #1462) changed nothing. A hosted test over fractional row heights (80 to 81 pt) did not reproduce it either, so only the real screen shows it.\n\n### Fix direction\n- Draw the sides in a section-level overlay (outside the per-row backgrounds), or\n- paint the row backgrounds differently so adjacent rows overlap by a pixel (not clipped to the cell).\nA check must render the real `SettingsView` at this layout (the hosted 700 pt window does not show it).\n\n### Acceptance\n- No pixel row without outline between the rows of a section in the real Réglages, Rétro dark and OG clair light, at the layout above.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_\n",
+  "closed_by": null,
+  "reactions": {
+   "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1476/reactions",
+   "total_count": 0,
+   "+1": 0,
+   "-1": 0,
+   "laugh": 0,
+   "hooray": 0,
+   "confused": 0,
+   "heart": 0,
+   "rocket": 0,
+   "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1476/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+ },
+ "comments": [],
+ "reviews": [],
+ "review_comments": []
+}

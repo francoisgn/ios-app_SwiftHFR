@@ -1,0 +1,153 @@
+{
+ "item": {
+  "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1466",
+  "repository_url": "https://api.github.com/repos/ezzz/HFRnow",
+  "labels_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1466/labels{/name}",
+  "comments_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1466/comments",
+  "events_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1466/events",
+  "html_url": "https://github.com/ezzz/HFRnow/issues/1466",
+  "id": 6666719447,
+  "node_id": "I_kwDOCP8v9c8AAAABjV4Q1w",
+  "number": 1466,
+  "title": "[SwiftHFR] Reader: one's own post looks like a quote, tone down its left bar (darker in dark theme, lighter in light theme)",
+  "user": {
+   "login": "francoisgn",
+   "id": 32835330,
+   "node_id": "MDQ6VXNlcjMyODM1MzMw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/32835330?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/francoisgn",
+   "html_url": "https://github.com/francoisgn",
+   "followers_url": "https://api.github.com/users/francoisgn/followers",
+   "following_url": "https://api.github.com/users/francoisgn/following{/other_user}",
+   "gists_url": "https://api.github.com/users/francoisgn/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/francoisgn/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/francoisgn/subscriptions",
+   "organizations_url": "https://api.github.com/users/francoisgn/orgs",
+   "repos_url": "https://api.github.com/users/francoisgn/repos",
+   "events_url": "https://api.github.com/users/francoisgn/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/francoisgn/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "labels": [
+   {
+    "id": 12850926699,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmUaw",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/type:%20feature",
+    "name": "type: feature",
+    "color": "a2eeef",
+    "default": false,
+    "description": "New capability or enhancement",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927523,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmXow",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/priority:%20low",
+    "name": "priority: low",
+    "color": "0e8a16",
+    "default": false,
+    "description": "When possible",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927647,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmYHw",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/difficulty:%20easy",
+    "name": "difficulty: easy",
+    "color": "bfdadc",
+    "default": false,
+    "description": "Well specified, low risk (Sonnet)",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928373,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fma9Q",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/area:%20app",
+    "name": "area: app",
+    "color": "ededed",
+    "default": false,
+    "description": "iOS app / UI",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928707,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmcQw",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/status:%20needs-triage",
+    "name": "status: needs-triage",
+    "color": "ffffff",
+    "default": false,
+    "description": "Not yet reviewed by a maintainer",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 13011372178,
+    "node_id": "LA_kwDOCP8v9c8AAAADB4nIkg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/origin:%20swift-feedback",
+    "name": "origin: swift-feedback",
+    "color": "99dede",
+    "default": false,
+    "description": "Found by testing SwiftHFR: operator device tests, beta testers, Mac checks, Bybifok on SwiftHFR",
+    "archived_at": null,
+    "archived_by": null
+   }
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [],
+  "milestone": null,
+  "comments": 0,
+  "created_at": "2026-11-28T14:49:29Z",
+  "updated_at": "2026-11-28T14:49:29Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "COLLABORATOR",
+  "issue_field_values": [],
+  "type": null,
+  "status": {
+   "id": 2,
+   "name": "Backlog",
+   "category": "backlog"
+  },
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+   "total": 0,
+   "completed": 0,
+   "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+   "blocked_by": 0,
+   "total_blocked_by": 0,
+   "blocking": 0,
+   "total_blocking": 0
+  },
+  "body": "### Summary\nOperator feedback, 2026-11-28 (device, dark theme, reader on « Evolutions code Forum HFR / Apps mobiles », operator's own post of 15:16): **one's own post looks like a quote.** The own-post marking (left accent bar + tinted body) uses the same vivid accent bar as a quote block, so the operator's message reads as a quotation; the next post (skylight) has a real quote (« JerryCrazy a écrit : ») with the same bar, and both look alike.\n\nScreenshot: shared by the operator in the session (not attachable from the CLI); it can be added here by hand.\n\n### Proposal (operator)\n- Keep the own-post marking but make it **pop less**: play on the gradient/tint of the left bar (and body tint if any).\n  - **Dark theme**: own-post left bar **darker** (less saturated, less « peps »).\n  - **Light theme**: own-post left bar **lighter** (less « peps »).\n- **Quotes stay as they are**: the quote style is the reference, the own-post marker must be visibly distinct from it.\n- The rule goes through the theme tokens (a dedicated own-post token, or a derived toned-down accent), so every theme gets it, with enough contrast left to see the marker (non-text contrast ≥ 3:1 against the background, or a documented exception if it is purely decorative).\n\n### Acceptance criteria\n- On a page holding both one's own post and a quote, the two are told apart at a glance, light and dark (Mac check, screenshots on the PR).\n- Quote blocks unchanged (before/after).\n- The own-post marker comes from a theme token, documented in `docs/THEMES.md`.\n",
+  "closed_by": null,
+  "reactions": {
+   "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1466/reactions",
+   "total_count": 0,
+   "+1": 0,
+   "-1": 0,
+   "laugh": 0,
+   "hooray": 0,
+   "confused": 0,
+   "heart": 0,
+   "rocket": 0,
+   "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1466/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+ },
+ "comments": [],
+ "reviews": [],
+ "review_comments": []
+}

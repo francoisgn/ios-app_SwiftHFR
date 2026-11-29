@@ -1,0 +1,142 @@
+{
+ "item": {
+  "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1465",
+  "repository_url": "https://api.github.com/repos/ezzz/HFRnow",
+  "labels_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1465/labels{/name}",
+  "comments_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1465/comments",
+  "events_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1465/events",
+  "html_url": "https://github.com/ezzz/HFRnow/issues/1465",
+  "id": 6666659168,
+  "node_id": "I_kwDOCP8v9c8AAAABjV0lYA",
+  "number": 1465,
+  "title": "[SwiftHFR] MP list: group MP rows lost their group icon, every row shows a blank grey disc",
+  "user": {
+   "login": "francoisgn",
+   "id": 32835330,
+   "node_id": "MDQ6VXNlcjMyODM1MzMw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/32835330?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/francoisgn",
+   "html_url": "https://github.com/francoisgn",
+   "followers_url": "https://api.github.com/users/francoisgn/followers",
+   "following_url": "https://api.github.com/users/francoisgn/following{/other_user}",
+   "gists_url": "https://api.github.com/users/francoisgn/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/francoisgn/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/francoisgn/subscriptions",
+   "organizations_url": "https://api.github.com/users/francoisgn/orgs",
+   "repos_url": "https://api.github.com/users/francoisgn/repos",
+   "events_url": "https://api.github.com/users/francoisgn/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/francoisgn/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "labels": [
+   {
+    "id": 12850926585,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmT-Q",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/type:%20bug",
+    "name": "type: bug",
+    "color": "d73a4a",
+    "default": false,
+    "description": "Something does not work as expected",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927369,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmXCQ",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/priority:%20medium",
+    "name": "priority: medium",
+    "color": "fbca04",
+    "default": false,
+    "description": "Do soon",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928373,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fma9Q",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/area:%20app",
+    "name": "area: app",
+    "color": "ededed",
+    "default": false,
+    "description": "iOS app / UI",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928707,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmcQw",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/status:%20needs-triage",
+    "name": "status: needs-triage",
+    "color": "ffffff",
+    "default": false,
+    "description": "Not yet reviewed by a maintainer",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 13011372178,
+    "node_id": "LA_kwDOCP8v9c8AAAADB4nIkg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/origin:%20swift-feedback",
+    "name": "origin: swift-feedback",
+    "color": "99dede",
+    "default": false,
+    "description": "Found by testing SwiftHFR: operator device tests, beta testers, Mac checks, Bybifok on SwiftHFR",
+    "archived_at": null,
+    "archived_by": null
+   }
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [],
+  "milestone": null,
+  "comments": 0,
+  "created_at": "2026-11-28T14:45:42Z",
+  "updated_at": "2026-11-28T14:45:42Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "COLLABORATOR",
+  "issue_field_values": [],
+  "type": null,
+  "status": {
+   "id": 2,
+   "name": "Backlog",
+   "category": "backlog"
+  },
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+   "total": 0,
+   "completed": 0,
+   "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+   "blocked_by": 0,
+   "total_blocked_by": 0,
+   "blocking": 0,
+   "total_blocking": 0
+  },
+  "body": "### Summary\nOperator feedback, 2026-11-28 (device, dark theme, Messages → « MP multiples » tab): **group MP rows lost their group icon**. Every row of the list, the two group conversations included (« Le Cabinet Whït • curiosités systémiques », « Le Cabinet Nwâr • nainjauneland »), shows a plain grey disc. One-to-one rows in the same list (« Kidîner vendredi… », « DT Claude PACHAYR ») show the same plain grey disc: no correspondent avatar, and no monogram either.\n\nExpected (`MessageRowView.avatarSubject(of:)` → `MessageAvatarView`): the group icon for a group thread (`thread.isGroup` or the « Interlocuteurs multiples » label), the correspondent's cached avatar or the monogram for a one-to-one row (#569, #714). A plain grey disc is what legacy / pre-#569 drew.\n\nScreenshot: shared by the operator in the session (not attachable from the CLI); it can be added here by hand.\n\n### Leads to check (not verified)\n1. **Row layout no longer uses `MessageAvatarView`.** A plain grey disc with neither icon nor initials looks like a placeholder drawn by another row style (the screenshot shows « non lu » capsules and a tinted unread row). Check which row view the current list/theme renders and whether it passes `isGroup` / the pseudo through. Recent changes on the MP list: #1453 (group MPs read like a public topic, `MessageListView`/`MessagesRootView`), #1347 (classic look).\n2. **Group icon asset.** `groupPlaceholder` resolves an image asset: check it exists in the app target for dark and light (a missing asset would draw an empty shape).\n3. **One-to-one avatars.** Since 2026-11-25/26 HFR refuses anonymous profile requests (403, `R1363a`, #1349, #1363); `MemberAvatarPrefetcher` now goes through the account's session and returns `.refused` without `md_id` (#1420). Check the lookup is not refused for this account (missing `md_id` → re-login asked) and that the monogram still shows meanwhile.\n\nContext: HFR is migrating its code (PHP 8.4, profiles behind login, API next); changes are announced in [Evolutions code Forum HFR / Apps mobiles](https://forum.hardware.fr/hfr/Programmation/Divers-6/evolutions-forum-mobiles-sujet_148793_1.htm#t2547021).\n\n### Acceptance criteria\n- Group MP rows show the group icon in every row style/theme, light and dark (test on `avatarSubject` + a snapshot or Mac check).\n- One-to-one rows show the cached avatar, else the monogram, never a blank disc.\n- If the lookup is refused (login/`md_id`), the row keeps the monogram and the refusal is not retried in a loop (#791).\n",
+  "closed_by": null,
+  "reactions": {
+   "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1465/reactions",
+   "total_count": 0,
+   "+1": 0,
+   "-1": 0,
+   "laugh": 0,
+   "hooray": 0,
+   "confused": 0,
+   "heart": 0,
+   "rocket": 0,
+   "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1465/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+ },
+ "comments": [],
+ "reviews": [],
+ "review_comments": []
+}
