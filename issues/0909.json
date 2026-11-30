@@ -77,13 +77,13 @@
     "archived_by": null
    },
    {
-    "id": 12850928810,
-    "node_id": "LA_kwDOCP8v9c8AAAAC_fmcqg",
-    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/status:%20ready",
-    "name": "status: ready",
-    "color": "0e8a16",
+    "id": 12852451469,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_hDYjQ",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/status:%20claimed",
+    "name": "status: claimed",
+    "color": "1d76db",
     "default": false,
-    "description": "Specified and ready to be picked",
+    "description": "A session has claimed it (/claim comment); see the claim rules in AGENTS.md",
     "archived_at": null,
     "archived_by": null
    },
@@ -138,7 +138,7 @@
   "milestone": null,
   "comments": 8,
   "created_at": "2026-11-15T12:27:44Z",
-  "updated_at": "2026-11-29T11:53:54Z",
+  "updated_at": "2026-11-30T13:35:56Z",
   "closed_at": null,
   "assignee": null,
   "author_association": "COLLABORATOR",

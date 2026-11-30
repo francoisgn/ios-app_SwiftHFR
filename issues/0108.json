@@ -77,17 +77,6 @@
     "archived_by": null
    },
    {
-    "id": 12850928810,
-    "node_id": "LA_kwDOCP8v9c8AAAAC_fmcqg",
-    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/status:%20ready",
-    "name": "status: ready",
-    "color": "0e8a16",
-    "default": false,
-    "description": "Specified and ready to be picked",
-    "archived_at": null,
-    "archived_by": null
-   },
-   {
     "id": 12852147120,
     "node_id": "LA_kwDOCP8v9c8AAAAC_gwzsA",
     "url": "https://api.github.com/repos/ezzz/HFRnow/labels/moust4ki%20aka%20bybifok%20finding",
@@ -110,18 +99,23 @@
     "archived_by": null
    }
   ],
-  "state": "open",
+  "state": "closed",
   "locked": false,
   "assignees": [],
   "milestone": null,
-  "comments": 1,
+  "comments": 2,
   "created_at": "2026-10-27T18:49:57Z",
-  "updated_at": "2026-11-12T04:03:11Z",
-  "closed_at": null,
+  "updated_at": "2026-11-29T18:55:53Z",
+  "closed_at": "2026-11-29T18:55:47Z",
   "assignee": null,
   "author_association": "COLLABORATOR",
   "issue_field_values": [],
   "type": null,
+  "status": {
+   "id": 5,
+   "name": "Done",
+   "category": "completed"
+  },
   "active_lock_reason": null,
   "sub_issues_summary": {
    "total": 0,
@@ -135,7 +129,27 @@
    "total_blocking": 0
   },
   "body": "### Summary\n\nCheck whether the legacy-app bug \"Topic loading: a cancelled request must never complete the next load\" exists in SwiftHFR (test on the lots named below) and fix it if so. Found by Bybifok (@moust4ki) in the legacy app.\n\n### Scope\n\nSwiftHFR work (from `docs/LOTS.md` \"Issues to open\" #7): One task per load, cancelled one cannot deliver; show at `DOMContentLoaded`; test with a fake page driver\n\nLegacy commit: `be196f8` (see [ezzz/HFRnow#3](https://github.com/ezzz/HFRnow/pull/3)).\n\nStatus in LOTS.md: blocked (LOT-083 (#101)).\n\n### Related lots\n\n—\n\n### Depends on\n\nLOT-083 (#101)\n\n### Credit\n\nFound by Bybifok (@moust4ki); credit the finding in the fix (label `moust4ki aka bybifok finding`). Legacy fix: ezzz/HFRnow#3 (open).\n\n### PRs\n\n- [ezzz/HFRnow#3](https://github.com/ezzz/HFRnow/pull/3) — Bybifok's legacy-app corrections (open, not ours)\n- [ezzz/HFRnow#13](https://github.com/ezzz/HFRnow/pull/13) — backlog of the findings in LOTS.md (merged)\n\n### Help wanted\n\n@moust4ki, you found this one: would you like to take it? The work is to check whether the bug exists in SwiftHFR (a test on the lots above) and, if it does, to fix it, with the credit to you. Not written yet for topics: LOT-083 (#101) (topic reader) has not started; LOT-082 (#100)'s `ContentLoader` already applies the rule to lists. Verification waits for LOT-083 (#101).\n\nTo take it, comment `/claim <your session id>` (e.g. `/claim human/moust4ki`) and open a PR into `dev-swift` with `Closes #<this issue>` (AGENTS.md §8, CONTRIBUTING.md). If you would rather not, say so and a maintainer session will pick it up.\n",
-  "closed_by": null,
+  "closed_by": {
+   "login": "francoisgn",
+   "id": 32835330,
+   "node_id": "MDQ6VXNlcjMyODM1MzMw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/32835330?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/francoisgn",
+   "html_url": "https://github.com/francoisgn",
+   "followers_url": "https://api.github.com/users/francoisgn/followers",
+   "following_url": "https://api.github.com/users/francoisgn/following{/other_user}",
+   "gists_url": "https://api.github.com/users/francoisgn/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/francoisgn/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/francoisgn/subscriptions",
+   "organizations_url": "https://api.github.com/users/francoisgn/orgs",
+   "repos_url": "https://api.github.com/users/francoisgn/repos",
+   "events_url": "https://api.github.com/users/francoisgn/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/francoisgn/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
   "reactions": {
    "url": "https://api.github.com/repos/ezzz/HFRnow/issues/108/reactions",
    "total_count": 0,
@@ -150,7 +164,7 @@
   },
   "timeline_url": "https://api.github.com/repos/ezzz/HFRnow/issues/108/timeline",
   "performed_via_github_app": null,
-  "state_reason": null,
+  "state_reason": "completed",
   "pinned_comment": null
  },
  "comments": [
@@ -188,6 +202,53 @@
    "pin": null,
    "reactions": {
     "url": "https://api.github.com/repos/ezzz/HFRnow/issues/comments/6476263135/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+   },
+   "performed_via_github_app": null,
+   "minimized": null
+  },
+  {
+   "url": "https://api.github.com/repos/ezzz/HFRnow/issues/comments/7260870629",
+   "html_url": "https://github.com/ezzz/HFRnow/issues/108#issuecomment-7260870629",
+   "issue_url": "https://api.github.com/repos/ezzz/HFRnow/issues/108",
+   "id": 7260870629,
+   "node_id": "IC_kwDOCP8v9c8AAAABsMgX5Q",
+   "user": {
+    "login": "francoisgn",
+    "id": 32835330,
+    "node_id": "MDQ6VXNlcjMyODM1MzMw",
+    "avatar_url": "https://avatars.githubusercontent.com/u/32835330?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/francoisgn",
+    "html_url": "https://github.com/francoisgn",
+    "followers_url": "https://api.github.com/users/francoisgn/followers",
+    "following_url": "https://api.github.com/users/francoisgn/following{/other_user}",
+    "gists_url": "https://api.github.com/users/francoisgn/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/francoisgn/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/francoisgn/subscriptions",
+    "organizations_url": "https://api.github.com/users/francoisgn/orgs",
+    "repos_url": "https://api.github.com/users/francoisgn/repos",
+    "events_url": "https://api.github.com/users/francoisgn/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/francoisgn/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "created_at": "2026-11-29T18:55:46Z",
+   "updated_at": "2026-11-29T18:55:46Z",
+   "body": "Closing as already fixed, per the verification above: one task per load, and a superseded or cancelled load never delivers. Done by LOT-083 in #257 (merged as ad071f0). Release inventory of 2026-11-29 (mac/mac-mbp).\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "author_association": "COLLABORATOR",
+   "pin": null,
+   "reactions": {
+    "url": "https://api.github.com/repos/ezzz/HFRnow/issues/comments/7260870629/reactions",
     "total_count": 0,
     "+1": 0,
     "-1": 0,

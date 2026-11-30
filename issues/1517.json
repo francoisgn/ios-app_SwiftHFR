@@ -1,0 +1,153 @@
+{
+ "item": {
+  "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1517",
+  "repository_url": "https://api.github.com/repos/ezzz/HFRnow",
+  "labels_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1517/labels{/name}",
+  "comments_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1517/comments",
+  "events_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1517/events",
+  "html_url": "https://github.com/ezzz/HFRnow/issues/1517",
+  "id": 6684057824,
+  "node_id": "I_kwDOCP8v9c8AAAABjmag4A",
+  "number": 1517,
+  "title": "[SwiftHFR] Settings sync: harden the once-only merge of newly synced keys (#1513 follow-up)",
+  "user": {
+   "login": "francoisgn",
+   "id": 32835330,
+   "node_id": "MDQ6VXNlcjMyODM1MzMw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/32835330?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/francoisgn",
+   "html_url": "https://github.com/francoisgn",
+   "followers_url": "https://api.github.com/users/francoisgn/followers",
+   "following_url": "https://api.github.com/users/francoisgn/following{/other_user}",
+   "gists_url": "https://api.github.com/users/francoisgn/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/francoisgn/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/francoisgn/subscriptions",
+   "organizations_url": "https://api.github.com/users/francoisgn/orgs",
+   "repos_url": "https://api.github.com/users/francoisgn/repos",
+   "events_url": "https://api.github.com/users/francoisgn/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/francoisgn/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "labels": [
+   {
+    "id": 12850926585,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmT-Q",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/type:%20bug",
+    "name": "type: bug",
+    "color": "d73a4a",
+    "default": false,
+    "description": "Something does not work as expected",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927523,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmXow",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/priority:%20low",
+    "name": "priority: low",
+    "color": "0e8a16",
+    "default": false,
+    "description": "When possible",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927647,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmYHw",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/difficulty:%20easy",
+    "name": "difficulty: easy",
+    "color": "bfdadc",
+    "default": false,
+    "description": "Well specified, low risk (Sonnet)",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928226,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmaYg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/area:%20storage",
+    "name": "area: storage",
+    "color": "ededed",
+    "default": false,
+    "description": "HFRStorage",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928810,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmcqg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/status:%20ready",
+    "name": "status: ready",
+    "color": "0e8a16",
+    "default": false,
+    "description": "Specified and ready to be picked",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 13011372178,
+    "node_id": "LA_kwDOCP8v9c8AAAADB4nIkg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/origin:%20swift-feedback",
+    "name": "origin: swift-feedback",
+    "color": "99dede",
+    "default": false,
+    "description": "Found by testing SwiftHFR: operator device tests, beta testers, Mac checks, Bybifok on SwiftHFR",
+    "archived_at": null,
+    "archived_by": null
+   }
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [],
+  "milestone": null,
+  "comments": 0,
+  "created_at": "2026-11-29T20:57:27Z",
+  "updated_at": "2026-11-29T20:57:27Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "COLLABORATOR",
+  "issue_field_values": [],
+  "type": null,
+  "status": {
+   "id": 2,
+   "name": "Backlog",
+   "category": "backlog"
+  },
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+   "total": 0,
+   "completed": 0,
+   "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+   "blocked_by": 0,
+   "total_blocked_by": 0,
+   "blocking": 0,
+   "total_blocking": 0
+  },
+  "body": "### Summary\nAs a member with several devices, I want the one-time merge of newly synced settings (#1513) to be reported when it fails and to be tested against doing nothing, so that a key another device removed never comes back silently. Follow-up of the round-2 Opus review of #1513.\n\n### Scope\n1. `SyncedSettingsStoreNewKeysTests.swift:34-39`: `theMergeHappensOnce…` also passes on code that never pushes. Keep the first launch's stores and assert `first.cloud.value(forKey: key) == .string(\"no\")`.\n2. `SyncedSettingsStore.recordMergedKeys` uses `try?`: a failed write is not reported in `deviceStateFailure` (as `record` does), and the key is merged again at every launch until a write succeeds. Report it.\n3. `syncedSince1148` is a hand-kept list: add a test or a check so that a future key moved from device to synced cannot be forgotten.\n\n### Acceptance criteria\n- Each point has a test that is red first.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+  "closed_by": null,
+  "reactions": {
+   "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1517/reactions",
+   "total_count": 0,
+   "+1": 0,
+   "-1": 0,
+   "laugh": 0,
+   "hooray": 0,
+   "confused": 0,
+   "heart": 0,
+   "rocket": 0,
+   "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1517/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+ },
+ "comments": [],
+ "reviews": [],
+ "review_comments": []
+}
