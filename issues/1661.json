@@ -1,0 +1,153 @@
+{
+ "item": {
+  "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1661",
+  "repository_url": "https://api.github.com/repos/ezzz/HFRnow",
+  "labels_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1661/labels{/name}",
+  "comments_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1661/comments",
+  "events_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1661/events",
+  "html_url": "https://github.com/ezzz/HFRnow/issues/1661",
+  "id": 6786017024,
+  "node_id": "I_kwDOCP8v9c8AAAABlHpnAA",
+  "number": 1661,
+  "title": "[SwiftHFR] Reader: quoting a message is refused on topics without a sub-category (rewritten citer-…htm link)",
+  "user": {
+   "login": "francoisgn",
+   "id": 32835330,
+   "node_id": "MDQ6VXNlcjMyODM1MzMw",
+   "avatar_url": "https://avatars.githubusercontent.com/u/32835330?v=4",
+   "gravatar_id": "",
+   "url": "https://api.github.com/users/francoisgn",
+   "html_url": "https://github.com/francoisgn",
+   "followers_url": "https://api.github.com/users/francoisgn/followers",
+   "following_url": "https://api.github.com/users/francoisgn/following{/other_user}",
+   "gists_url": "https://api.github.com/users/francoisgn/gists{/gist_id}",
+   "starred_url": "https://api.github.com/users/francoisgn/starred{/owner}{/repo}",
+   "subscriptions_url": "https://api.github.com/users/francoisgn/subscriptions",
+   "organizations_url": "https://api.github.com/users/francoisgn/orgs",
+   "repos_url": "https://api.github.com/users/francoisgn/repos",
+   "events_url": "https://api.github.com/users/francoisgn/events{/privacy}",
+   "received_events_url": "https://api.github.com/users/francoisgn/received_events",
+   "type": "User",
+   "user_view_type": "public",
+   "site_admin": false
+  },
+  "labels": [
+   {
+    "id": 12850926585,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmT-Q",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/type:%20bug",
+    "name": "type: bug",
+    "color": "d73a4a",
+    "default": false,
+    "description": "Something does not work as expected",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927253,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmWlQ",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/priority:%20high",
+    "name": "priority: high",
+    "color": "e11d21",
+    "default": false,
+    "description": "Do first",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850927647,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmYHw",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/difficulty:%20easy",
+    "name": "difficulty: easy",
+    "color": "bfdadc",
+    "default": false,
+    "description": "Well specified, low risk (Sonnet)",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928373,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fma9Q",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/area:%20app",
+    "name": "area: app",
+    "color": "ededed",
+    "default": false,
+    "description": "iOS app / UI",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 12850928810,
+    "node_id": "LA_kwDOCP8v9c8AAAAC_fmcqg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/status:%20ready",
+    "name": "status: ready",
+    "color": "0e8a16",
+    "default": false,
+    "description": "Specified and ready to be picked",
+    "archived_at": null,
+    "archived_by": null
+   },
+   {
+    "id": 13011372178,
+    "node_id": "LA_kwDOCP8v9c8AAAADB4nIkg",
+    "url": "https://api.github.com/repos/ezzz/HFRnow/labels/origin:%20swift-feedback",
+    "name": "origin: swift-feedback",
+    "color": "99dede",
+    "default": false,
+    "description": "Found by testing SwiftHFR: operator device tests, beta testers, Mac checks, Bybifok on SwiftHFR",
+    "archived_at": null,
+    "archived_by": null
+   }
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [],
+  "milestone": null,
+  "comments": 0,
+  "created_at": "2026-12-04T06:09:35Z",
+  "updated_at": "2026-12-04T06:09:35Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "COLLABORATOR",
+  "issue_field_values": [],
+  "type": null,
+  "status": {
+   "id": 2,
+   "name": "Backlog",
+   "category": "backlog"
+  },
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+   "total": 0,
+   "completed": 0,
+   "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+   "blocked_by": 0,
+   "total_blocked_by": 0,
+   "blocking": 0,
+   "total_blocking": 0
+  },
+  "body": "### Summary\nOn a topic without a sub-category, HFR rewrites the single-message quote link to `/hfr/<forum>/citer-<post>-<numreponse>-<page>-<i>.htm`, with no `message.php`, `cat` or `post`. `QuoteFlow.isQuoteLink` accepts only `/message.php`, so quoting one message is probably refused on every such topic. Found while fixing #1658 (PR #1660). The capture `R1658a` (Apple « [Topic Unique] Super HFR+ », page 513, user1) carries these links.\n\n### Scope\n- Check in the app, on `R1658a`, that the quote action is refused or missing.\n- Accept the rewritten quote link with the same strictness as #1660's `HFRURL.answerLink`: the topic number, the forum slug of the page, the same host.\n- Do the same for the multi-quote links if they are rewritten too.\n- Cite legacy @ 87fe0d1c for how it follows quote links.\n- Add a test on `R1658a` that fails today.\n\n### Acceptance\n- Quoting a message works on a topic without a sub-category.\n- Other topics' links stay refused.\n\n### Relates\n#1658, #1660\n",
+  "closed_by": null,
+  "reactions": {
+   "url": "https://api.github.com/repos/ezzz/HFRnow/issues/1661/reactions",
+   "total_count": 0,
+   "+1": 0,
+   "-1": 0,
+   "laugh": 0,
+   "hooray": 0,
+   "confused": 0,
+   "heart": 0,
+   "rocket": 0,
+   "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/ezzz/HFRnow/issues/1661/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+ },
+ "comments": [],
+ "reviews": [],
+ "review_comments": []
+}
